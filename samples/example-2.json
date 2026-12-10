@@ -1,0 +1,8 @@
+{
+  "From": "sender@example.com",
+  "To": "t.kogni@acl.com",
+  "Copy": "i.ivanov@tbank.ru",
+  "BlindCopy": null,
+  "Title": "Example 2",
+  "Body": "The exception in Copy suppresses T-Bank additions."
+}

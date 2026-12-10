@@ -1,0 +1,8 @@
+{
+  "From": "sender@example.com",
+  "To": "q.qweshnikov@batut.com; w.petrov@alfa.com;",
+  "Copy": "f.patit@buisness.com",
+  "BlindCopy": null,
+  "Title": "Example 1",
+  "Body": "Add the Alfa address to Copy."
+}

@@ -1,0 +1,8 @@
+{
+  "From": "sender@example.com",
+  "To": "i.ivanov@tbank.ru; w.petrov@alfa.com; z.sidorov@vtb.ru;",
+  "Copy": "t.tbankovich@tbank.ru; T.TBANKOVICH@TBANK.RU; c.colleague@example.com",
+  "BlindCopy": "archive@example.com",
+  "Title": "Mixed domains",
+  "Body": "Remove T-Bank addresses and add the Alfa and VTB addresses."
+}

@@ -1,0 +1,8 @@
+{
+  "From": "sender@example.com",
+  "To": "z.xcy@email.com",
+  "Copy": "p.rivet@email.com",
+  "BlindCopy": null,
+  "Title": "Example 4",
+  "Body": "No domain rule applies."
+}
